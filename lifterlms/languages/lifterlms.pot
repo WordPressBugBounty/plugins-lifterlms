@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: LifterLMS 11.1.1\n"
+"Project-Id-Version: LifterLMS 11.1.2\n"
 "Report-Msgid-Bugs-To: https://lifterlms.com/my-account/my-tickets\n"
 "Last-Translator: Team LifterLMS <team@lifterlms.com>\n"
 "Language-Team: Team LifterLMS <team@lifterlms.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-24T17:22:31+00:00\n"
+"POT-Creation-Date: 2026-12-03T15:35:28+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: llms/dev 0.3.1\n"
 "X-Domain: lifterlms\n"
@@ -383,7 +383,7 @@ msgstr ""
 #: includes/admin/post-types/meta-boxes/class.llms.meta.box.award.engagement.submit.php:206
 #: includes/admin/reporting/tables/llms.table.quiz.attempts.php:291
 #: includes/class.llms.roles.php:363
-#: includes/class.llms.view.manager.php:259
+#: includes/class.llms.view.manager.php:265
 #: includes/functions/updates/llms-functions-updates-303.php:28
 #: libraries/lifterlms-rest/includes/abilities/class-llms-rest-abilities.php:158
 #: assets/js/llms-admin-certificate-editor.js:31
@@ -1271,56 +1271,56 @@ msgstr ""
 msgid "Error: You do not have permission to edit this course."
 msgstr ""
 
-#: includes/admin/class.llms.admin.builder.php:684
+#: includes/admin/class.llms.admin.builder.php:711
 msgid "Invalid course ID"
 msgstr ""
 
-#: includes/admin/class.llms.admin.builder.php:691
+#: includes/admin/class.llms.admin.builder.php:718
 msgid "You cannot edit this course!"
 msgstr ""
 
-#: includes/admin/class.llms.admin.builder.php:700
+#: includes/admin/class.llms.admin.builder.php:727
 #: includes/class.llms.post-types.php:498
 msgid "New Course"
 msgstr ""
 
 #. Translators: %s = Item id.
-#: includes/admin/class.llms.admin.builder.php:828
+#: includes/admin/class.llms.admin.builder.php:855
 #, php-format
 msgid "Unable to detach \"%s\". Invalid ID."
 msgstr ""
 
 #. Translators: %s = Item id.
-#: includes/admin/class.llms.admin.builder.php:917
+#: includes/admin/class.llms.admin.builder.php:944
 #, php-format
 msgid "Unable to delete \"%s\". Invalid ID."
 msgstr ""
 
 #. Translators: %s = Question choice ID.
-#: includes/admin/class.llms.admin.builder.php:1010
+#: includes/admin/class.llms.admin.builder.php:1037
 #, php-format
 msgid "Error deleting the question choice \"%s\""
 msgstr ""
 
 #. Translators: %s = Post type name.
-#: includes/admin/class.llms.admin.builder.php:1047
+#: includes/admin/class.llms.admin.builder.php:1074
 #, php-format
 msgid "%s cannot be deleted via the Course Builder."
 msgstr ""
 
 #. Translators: %1$s = Post type singular name; %2$d = Post id.
-#: includes/admin/class.llms.admin.builder.php:1071
+#: includes/admin/class.llms.admin.builder.php:1098
 #, php-format
 msgid "Error deleting the %1$s \"%2$d\"."
 msgstr ""
 
 #. Translators: %s = Lesson post id.
-#: includes/admin/class.llms.admin.builder.php:1204
+#: includes/admin/class.llms.admin.builder.php:1231
 #, php-format
 msgid "Unable to update lesson \"%s\". You are not allowed to edit the parent course."
 msgstr ""
 
-#: includes/admin/class.llms.admin.builder.php:1215
+#: includes/admin/class.llms.admin.builder.php:1242
 #: includes/class.llms.l10n.frontend.php:95
 #: includes/class.llms.l10n.frontend.php:417
 #: includes/class.llms.post-types.php:572
@@ -1329,34 +1329,34 @@ msgid "New Lesson"
 msgstr ""
 
 #. Translators: %s = Lesson post id.
-#: includes/admin/class.llms.admin.builder.php:1231
-#: includes/admin/class.llms.admin.builder.php:1236
-#: includes/admin/class.llms.admin.builder.php:1246
+#: includes/admin/class.llms.admin.builder.php:1258
+#: includes/admin/class.llms.admin.builder.php:1263
+#: includes/admin/class.llms.admin.builder.php:1273
 #, php-format
 msgid "Unable to update lesson \"%s\". Invalid lesson ID."
 msgstr ""
 
 #. Translators: %s = Question post id.
-#: includes/admin/class.llms.admin.builder.php:1412
-#: includes/admin/class.llms.admin.builder.php:1418
-#: includes/admin/class.llms.admin.builder.php:1437
+#: includes/admin/class.llms.admin.builder.php:1449
+#: includes/admin/class.llms.admin.builder.php:1455
+#: includes/admin/class.llms.admin.builder.php:1482
 #, php-format
 msgid "Unable to update question \"%s\". Invalid question ID."
 msgstr ""
 
 #. Translators: %s = Question choice ID.
-#: includes/admin/class.llms.admin.builder.php:1490
+#: includes/admin/class.llms.admin.builder.php:1535
 #, php-format
 msgid "Unable to update choice \"%s\". Invalid choice ID."
 msgstr ""
 
 #. Translators: %s = Quiz post id.
-#: includes/admin/class.llms.admin.builder.php:1538
+#: includes/admin/class.llms.admin.builder.php:1583
 #, php-format
 msgid "Unable to update quiz \"%s\". You are not allowed to edit the parent course."
 msgstr ""
 
-#: includes/admin/class.llms.admin.builder.php:1548
+#: includes/admin/class.llms.admin.builder.php:1593
 #: includes/class.llms.l10n.frontend.php:117
 #: includes/class.llms.l10n.frontend.php:371
 #: includes/class.llms.post-types.php:611
@@ -1364,23 +1364,23 @@ msgid "New Quiz"
 msgstr ""
 
 #. Translators: %s = Quiz post id.
-#: includes/admin/class.llms.admin.builder.php:1562
-#: includes/admin/class.llms.admin.builder.php:1566
-#: includes/admin/class.llms.admin.builder.php:1579
+#: includes/admin/class.llms.admin.builder.php:1607
+#: includes/admin/class.llms.admin.builder.php:1611
+#: includes/admin/class.llms.admin.builder.php:1621
 #, php-format
 msgid "Unable to update quiz \"%s\". Invalid quiz ID."
 msgstr ""
 
 #. Translators: %s = Section post id.
-#: includes/admin/class.llms.admin.builder.php:1652
+#: includes/admin/class.llms.admin.builder.php:1699
 #, php-format
 msgid "Unable to update section \"%s\". You are not allowed to edit the parent course."
 msgstr ""
 
 #. Translators: %s = Section post id.
-#: includes/admin/class.llms.admin.builder.php:1672
-#: includes/admin/class.llms.admin.builder.php:1677
-#: includes/admin/class.llms.admin.builder.php:1686
+#: includes/admin/class.llms.admin.builder.php:1719
+#: includes/admin/class.llms.admin.builder.php:1724
+#: includes/admin/class.llms.admin.builder.php:1733
 #, php-format
 msgid "Unable to update section \"%s\". Invalid section ID."
 msgstr ""
@@ -2403,7 +2403,7 @@ msgstr ""
 
 #: includes/admin/post-types/meta-boxes/class.llms.meta.box.coupon.php:64
 #: includes/admin/post-types/meta-boxes/class.llms.meta.box.coupon.php:70
-#: includes/class.llms.ajax.handler.php:1135
+#: includes/class.llms.ajax.handler.php:1158
 #: includes/llms.functions.core.php:1105
 msgid "ID#"
 msgstr ""
@@ -8259,7 +8259,7 @@ msgstr ""
 #. Translators: %s = The user-submitted coupon code.
 #. Translators: %s = coupon code.
 #: includes/class-llms-order-generator.php:557
-#: includes/class.llms.ajax.handler.php:1252
+#: includes/class.llms.ajax.handler.php:1276
 #: includes/functions/llms.functions.order.php:432
 #, php-format
 msgid "Coupon code \"%s\" not found."
@@ -8354,7 +8354,7 @@ msgstr ""
 #: includes/class.llms.ajax.handler.php:57
 #: includes/class.llms.ajax.handler.php:83
 #: includes/class.llms.ajax.handler.php:110
-#: includes/class.llms.ajax.handler.php:1186
+#: includes/class.llms.ajax.handler.php:1209
 msgid "Missing required parameters"
 msgstr ""
 
@@ -8403,7 +8403,7 @@ msgstr ""
 #: includes/class.llms.ajax.handler.php:704
 #: includes/class.llms.ajax.handler.php:770
 #: includes/class.llms.ajax.handler.php:882
-#: includes/class.llms.template.loader.php:433
+#: includes/class.llms.template.loader.php:451
 msgid "You must be logged in to take quizzes."
 msgstr ""
 
@@ -8463,60 +8463,66 @@ msgstr ""
 msgid "There was an error recording your answer. Please return to the lesson and begin again."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1190
+#: includes/class.llms.ajax.handler.php:991
+#: includes/functions/llms.functions.order.php:326
+#: includes/functions/llms.functions.order.php:410
+msgid "Invalid Access Plan ID."
+msgstr ""
+
+#: includes/class.llms.ajax.handler.php:1213
 msgid "Invalid status"
 msgstr ""
 
 #. Translators: %s = action add|remove|delete.
-#: includes/class.llms.ajax.handler.php:1212
+#: includes/class.llms.ajax.handler.php:1235
 #, php-format
 msgid "Action \"%1$s\" failed. Please try again"
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1239
+#: includes/class.llms.ajax.handler.php:1262
 msgid "Please enter a coupon code."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1243
+#: includes/class.llms.ajax.handler.php:1266
 msgid "Please enter a plan ID."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1403
+#: includes/class.llms.ajax.handler.php:1429
 msgid "Invalid access plan ID."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1407
+#: includes/class.llms.ajax.handler.php:1433
 msgid "Access plan does not belong to this product."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1455
+#: includes/class.llms.ajax.handler.php:1481
 msgid "Missing tracking data."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1481
-#: includes/class.llms.ajax.handler.php:1569
+#: includes/class.llms.ajax.handler.php:1507
+#: includes/class.llms.ajax.handler.php:1595
 msgid "Session token is required."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1486
-#: includes/class.llms.ajax.handler.php:1574
+#: includes/class.llms.ajax.handler.php:1512
+#: includes/class.llms.ajax.handler.php:1600
 msgid "Invalid session token."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1491
+#: includes/class.llms.ajax.handler.php:1517
 msgid "You must be logged in."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1495
-#: includes/class.llms.ajax.handler.php:1579
+#: includes/class.llms.ajax.handler.php:1521
+#: includes/class.llms.ajax.handler.php:1605
 msgid "Invalid session."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1501
+#: includes/class.llms.ajax.handler.php:1527
 msgid "This session has been replaced. Please reload the page to continue tracking time."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1520
+#: includes/class.llms.ajax.handler.php:1546
 msgid "Rate limit exceeded."
 msgstr ""
 
@@ -8658,7 +8664,7 @@ msgstr ""
 
 #: includes/class.llms.l10n.frontend.php:56
 #: includes/class.llms.l10n.frontend.php:556
-#: includes/functions/llms.functions.access.php:212
+#: includes/functions/llms.functions.access.php:230
 msgid "You do not have permission to access this content"
 msgstr ""
 
@@ -10654,7 +10660,7 @@ msgstr ""
 msgid "Sorry, you are not allowed to delete %s with active subscriptions."
 msgstr ""
 
-#: includes/class.llms.query.php:465
+#: includes/class.llms.query.php:494
 msgctxt "slug"
 msgid "my_certificate"
 msgstr ""
@@ -10842,11 +10848,11 @@ msgstr ""
 msgid "Log In"
 msgstr ""
 
-#: includes/class.llms.template.loader.php:423
+#: includes/class.llms.template.loader.php:441
 msgid "You must be enrolled in the course to access this quiz."
 msgstr ""
 
-#: includes/class.llms.template.loader.php:821
+#: includes/class.llms.template.loader.php:932
 msgid "This content is restricted"
 msgstr ""
 
@@ -10862,15 +10868,15 @@ msgstr ""
 msgid "View as %s"
 msgstr ""
 
-#: includes/class.llms.view.manager.php:257
+#: includes/class.llms.view.manager.php:263
 msgid "Myself"
 msgstr ""
 
-#: includes/class.llms.view.manager.php:258
+#: includes/class.llms.view.manager.php:264
 msgid "Visitor"
 msgstr ""
 
-#: includes/class.llms.view.manager.php:415
+#: includes/class.llms.view.manager.php:421
 msgid "This is a preview of the Open Registration form but Open Registration is currently disabled. Enable Open Registration to allow users to create accounts on this page."
 msgstr ""
 
@@ -11116,7 +11122,7 @@ msgstr ""
 msgid "You must be logged in to perform this action."
 msgstr ""
 
-#: includes/forms/class-llms-form-handler.php:491
+#: includes/forms/class-llms-form-handler.php:494
 msgid "This form contains a field that cannot be saved. Please contact the site administrator."
 msgstr ""
 
@@ -11535,28 +11541,28 @@ msgid "Address Line 2"
 msgstr ""
 
 #. Translators: %$1s = lesson title; %2$s link of the course prerequisite
-#: includes/functions/llms.functions.access.php:222
+#: includes/functions/llms.functions.access.php:240
 #, php-format
 msgctxt "restricted by course prerequisite message"
 msgid "The lesson \"%1$s\" cannot be accessed until the required prerequisite course \"%2$s\" is completed."
 msgstr ""
 
 #. Translators: %$1s = lesson title; %2$s link of the track prerequisite
-#: includes/functions/llms.functions.access.php:238
+#: includes/functions/llms.functions.access.php:256
 #, php-format
 msgctxt "restricted by course track prerequisite message"
 msgid "The lesson \"%1$s\" cannot be accessed until the required prerequisite track \"%2$s\" is completed."
 msgstr ""
 
 #. Translators: %$1s = lesson title; %2$s available date
-#: includes/functions/llms.functions.access.php:268
+#: includes/functions/llms.functions.access.php:286
 #, php-format
 msgctxt "lesson restricted by drip settings message"
 msgid "The lesson \"%1$s\" will be available on %2$s"
 msgstr ""
 
 #. Translators: %$1s = lesson title; %2$s link of the lesson prerequisite
-#: includes/functions/llms.functions.access.php:284
+#: includes/functions/llms.functions.access.php:302
 #, php-format
 msgctxt "lesson restricted by prerequisite message"
 msgid "The lesson \"%1$s\" cannot be accessed until the required prerequisite \"%2$s\" is completed."
@@ -11677,11 +11683,6 @@ msgstr ""
 
 #: includes/functions/llms.functions.order.php:85
 msgid "The selected payment gateway does not support one-time payments."
-msgstr ""
-
-#: includes/functions/llms.functions.order.php:326
-#: includes/functions/llms.functions.order.php:410
-msgid "Invalid Access Plan ID."
 msgstr ""
 
 #: includes/functions/llms.functions.order.php:329
@@ -11968,15 +11969,15 @@ msgstr ""
 msgid "Private Course Forums"
 msgstr ""
 
-#: includes/integrations/class.llms.integration.bbpress.php:207
+#: includes/integrations/class.llms.integration.bbpress.php:208
 msgid "You must be enrolled in this course to access the course forum."
 msgstr ""
 
-#: includes/integrations/class.llms.integration.bbpress.php:402
+#: includes/integrations/class.llms.integration.bbpress.php:403
 msgid "Student creates a new forum topic"
 msgstr ""
 
-#: includes/integrations/class.llms.integration.bbpress.php:403
+#: includes/integrations/class.llms.integration.bbpress.php:404
 msgid "Student creates a new forum reply"
 msgstr ""
 
@@ -25321,139 +25322,139 @@ msgstr ""
 msgid "The %s cannot be deleted."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1412
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1492
 msgid "Unique Identifier. The WordPress Post ID."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1418
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1498
 #: libraries/lifterlms-rest/includes/server/class-llms-rest-students-progress-controller.php:233
 #: libraries/lifterlms-rest/includes/server/class-llms-rest-webhooks-controller.php:182
 msgid "Creation date. Format: Y-m-d H:i:s"
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1423
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1503
 msgid "Creation date (in GMT). Format: Y-m-d H:i:s"
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1428
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1508
 #: libraries/lifterlms-rest/includes/server/class-llms-rest-students-progress-controller.php:242
 #: libraries/lifterlms-rest/includes/server/class-llms-rest-webhooks-controller.php:189
 msgid "Date last modified. Format: Y-m-d H:i:s"
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1434
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1514
 msgid "Date last modified (in GMT). Format: Y-m-d H:i:s"
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1440
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1520
 msgid "Order of the post among its siblings. Used for ordering questions within a quiz, lessons within a section, and similar hierarchical relationships."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1449
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1529
 msgid "Post title."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1459
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1539
 msgid "Raw title. Useful when displaying title in the WP Block Editor. Only returned in edit context."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1464
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1544
 msgid "Rendered title."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1473
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1553
 msgid "The HTML content of the post."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1482
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1562
 msgid "Rendered HTML content."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1488
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1568
 msgid "Raw HTML content. Useful when displaying title in the WP Block Editor. Only returned in edit context."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1493
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1573
 msgid "Whether the content is protected with a password."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1502
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1582
 msgid "The HTML excerpt of the post."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1510
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1590
 msgid "Rendered HTML excerpt."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1516
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1596
 msgid "Raw HTML excerpt. Useful when displaying title in the WP Block Editor. Only returned in edit context."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1521
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1601
 msgid "Whether the excerpt is protected with a password."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1529
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1609
 msgid "Post URL."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1536
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1616
 msgid "Post URL slug."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1544
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1624
 msgid "LifterLMS custom post type"
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1550
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1630
 msgid "The publication status of the post."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1564
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1644
 msgid "Password used to protect access to the content."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1569
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1649
 msgid "Featured image ID."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1574
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1654
 msgid "Post comment status. Default comment status dependent upon general WordPress post discussion settings."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1581
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1661
 msgid "Post ping status. Default ping status dependent upon general WordPress post discussion settings."
 msgstr ""
 
 #. translators: %s: post type
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1621
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1701
 #, php-format
 msgid "The %s cannot be retrieved."
 msgstr ""
 
 #. translators: %s: post type
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1647
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1727
 #, php-format
 msgid "The %s cannot be created."
 msgstr ""
 
 #. Translators: %s = The post type name.
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1826
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1906
 #, php-format
 msgid "Sorry, you are not allowed to create private %s."
 msgstr ""
 
 #. Translators: $s = The post type name.
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1833
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1913
 #, php-format
 msgid "Sorry, you are not allowed to publish %s."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1866
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:1946
 msgid "Invalid featured media ID."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:2135
+#: libraries/lifterlms-rest/includes/abstracts/class-llms-rest-posts-controller.php:2215
 msgid "Status is forbidden."
 msgstr ""
 
@@ -25621,7 +25622,7 @@ msgstr ""
 #. Translators: %1$s = error message; %2$s = error code.
 #. Translators: %1$s = Error message; %2$s = Error code.
 #: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-form-controller.php:164
-#: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-api-keys.php:249
+#: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-api-keys.php:256
 #, php-format
 msgid "Error: %1$s [Code: %2$s]"
 msgstr ""
@@ -25694,13 +25695,21 @@ msgstr ""
 msgid "Invalid api key."
 msgstr ""
 
+#: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-api-keys.php:242
+msgid "You are not allowed to manage API keys."
+msgstr ""
+
 #. Translators: %s = Invalid API Key ID.
-#: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-api-keys.php:303
+#: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-api-keys.php:310
 #, php-format
 msgid "\"%s\" is not a valid API Key."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-api-keys.php:337
+#: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-api-keys.php:315
+msgid "You are not allowed to edit an API key owned by this user."
+msgstr ""
+
+#: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-api-keys.php:353
 msgid "You are not allowed to assign this user as the key owner."
 msgstr ""
 
@@ -25817,7 +25826,7 @@ msgstr ""
 msgid "\"%s\" is not a valid permission."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/class-llms-rest-authentication.php:387
+#: libraries/lifterlms-rest/includes/class-llms-rest-authentication.php:439
 msgid "LifterLMS REST API"
 msgstr ""
 
@@ -26020,6 +26029,10 @@ msgstr ""
 msgid "\"%s\" is required."
 msgstr ""
 
+#: libraries/lifterlms-rest/includes/class-llms-rest-webhooks.php:522
+msgid "\"delivery_url\" must be a valid http or https URL."
+msgstr ""
+
 #: libraries/lifterlms-rest/includes/models/class-llms-rest-webhook.php:148
 msgid "M j, Y @ H:i"
 msgstr ""
@@ -26050,40 +26063,44 @@ msgstr ""
 msgid "Only %1$d %2$s allowed per %3$s"
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:86
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:72
+msgid "You are not allowed to manage an API key owned by this user."
+msgstr ""
+
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:112
 msgid "Include only API keys matching a specific permission."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:92
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:118
 msgid "Include only keys for the specified user(s). Accepts a single id or a comma separated list of ids."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:97
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:123
 msgid "Exclude keys for the specified user(s). Accepts a single id or a comma separated list of ids."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:120
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:146
 #: libraries/lifterlms-rest/includes/server/class-llms-rest-webhooks-controller.php:147
 msgid "Friendly, human-readable name or description."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:129
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:155
 msgid "Determines the capabilities and permissions of the key."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:136
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:162
 msgid "The WordPress User ID of the key owner."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:146
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:172
 msgid "The last 7 characters of the Consumer Key."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:152
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:178
 msgid "The date the key was last used. Format: Y-m-d H:i:s."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:438
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-api-keys-controller.php:464
 msgid "You are not allowed to create or edit an API key for this user."
 msgstr ""
 
@@ -26485,7 +26502,7 @@ msgid "You are not allowed to list instructors."
 msgstr ""
 
 #: libraries/lifterlms-rest/includes/server/class-llms-rest-instructors-controller.php:316
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:472
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:473
 msgid "You are not allowed to edit this user."
 msgstr ""
 
@@ -27067,27 +27084,27 @@ msgstr ""
 msgid "You are not allowed to create new students."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:91
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:92
 msgid "You are not allowed to delete this student."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:109
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:110
 msgid "Retrieve only students enrolled in the specified course(s) and/or membership(s). Accepts a single WP Post ID or a comma separated list of IDs."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:117
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:118
 msgid "Retrieve only students not enrolled in the specified course(s) and/or membership(s). Accepts a single WP Post ID or a comma separated list of IDs."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:153
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:154
 msgid "You are not allowed to view this student."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:170
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:171
 msgid "You are not allowed to filter students by role."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:174
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:175
 msgid "You are not allowed to list students."
 msgstr ""
 
@@ -28171,65 +28188,69 @@ msgstr ""
 msgid "Time Limit: %s"
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:35
+#: templates/quiz/results-attempt-questions-list.php:36
 msgid "This question has been deleted"
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:38
-#: templates/quiz/results-attempt-questions-list.php:70
+#: templates/quiz/results-attempt-questions-list.php:39
+#: templates/quiz/results-attempt-questions-list.php:71
 #, php-format
 msgid "%1$d / %2$d points"
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:62
-#: templates/quiz/results-attempt-questions-list.php:75
+#: templates/quiz/results-attempt-questions-list.php:63
+#: templates/quiz/results-attempt-questions-list.php:76
 msgid "Show answer details"
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:63
+#: templates/quiz/results-attempt-questions-list.php:64
 msgid "Hide answer details"
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:92
+#: templates/quiz/results-attempt-questions-list.php:93
 msgid "Selected answer: "
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:101
+#: templates/quiz/results-attempt-questions-list.php:102
 msgid "Correct answer: "
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:109
+#: templates/quiz/results-attempt-questions-list.php:110
 msgid "Clarification: "
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:118
+#: templates/quiz/results-attempt-questions-list.php:119
 msgid "Instructor remarks: "
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:129
+#: templates/quiz/results-attempt-questions-list.php:130
 msgid "The quiz is still ongoing."
 msgstr ""
 
-#: templates/quiz/results-attempt-questions-list.php:131
+#: templates/quiz/results-attempt-questions-list.php:132
 msgid "The quiz is still ongoing. You can resume your attempt by clicking the 'Resume Quiz' button."
 msgstr ""
 
-#: templates/quiz/results-attempt.php:23
+#: templates/quiz/results-attempt-questions-list.php:134
+msgid "This attempt has not been completed, so its results are not available."
+msgstr ""
+
+#: templates/quiz/results-attempt.php:24
 #, php-format
 msgid "Attempt #%d Results"
 msgstr ""
 
-#: templates/quiz/results-attempt.php:32
+#: templates/quiz/results-attempt.php:33
 #, php-format
 msgid "Correct Answers: %1$d / %2$d"
 msgstr ""
 
-#: templates/quiz/results-attempt.php:34
+#: templates/quiz/results-attempt.php:35
 #, php-format
 msgid "Completed: %s"
 msgstr ""
 
-#: templates/quiz/results-attempt.php:35
+#: templates/quiz/results-attempt.php:36
 #, php-format
 msgid "Total time: %s"
 msgstr ""

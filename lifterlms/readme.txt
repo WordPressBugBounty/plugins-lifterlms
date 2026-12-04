@@ -7,7 +7,7 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 11.1.1
+Stable tag: 11.1.2
 
 Complete WordPress LMS (learning management system) to create, launch, and scale eLearning: sell online courses, memberships, quizzes, and training.
 
@@ -550,6 +550,24 @@ Please contact the LifterLMS team directly to report a security issue: [https://
 
 == Changelog ==
 
+= v11.1.2 - 2026-12-03 =
+
+##### Bug Fixes
+
++ Fixed the Setup Wizard not opening after LifterLMS is activated on a new site.
++ Fixed shortcodes in the membership restriction notice showing as raw text for restricted posts on archives, search results, and post lists.
+
+##### Security Fixes
+
++ Additional security enhancements.
++ Additional checks when viewing content as another user type. Thanks [@vuxvinh](https://github.com/vuxvinh)!
+
+##### Updated Templates
+
++ [templates/quiz/results-attempt-questions-list.php](https://github.com/gocodebox/lifterlms/blob/11.1.2/templates/quiz/results-attempt-questions-list.php)
++ [templates/quiz/results-attempt.php](https://github.com/gocodebox/lifterlms/blob/11.1.2/templates/quiz/results-attempt.php)
+
+
 = v11.1.1 - 2026-11-24 =
 
 ##### Updates and Enhancements
@@ -882,33 +900,6 @@ Please contact the LifterLMS team directly to report a security issue: [https://
 
 + Additional checks on access plan button output. Thanks [@thaer-assfour](https://github.com/thaer-assfour)!
 + Additional checks on settings save. Thanks [@thaer-assfour](https://github.com/thaer-assfour)!
-
-
-= v10.1.1 - 2026-08-11 =
-
-##### Updates and Enhancements
-
-+ Increased entropy used when generating order keys. Thanks [@enterlectury](https://github.com/enterlectury)!
-
-##### Bug Fixes
-
-+ Fixed saving when attaching an existing lesson after editing its title or permalink in the Course Builder.
-+ Fixed the "View add-on details" tooltip being cut off on the Add-ons screen. [#3301](https://github.com/gocodebox/lifterlms/issues/3301)
-+ Fixed access plan details not saving when using the course or membership Save button in the block editor. [#3256](https://github.com/gocodebox/lifterlms/issues/3256), [#3300](https://github.com/gocodebox/lifterlms/issues/3300)
-+ Fixed duplicate engagement emails sent to all recipients when multiple emails share the same triggering post.
-+ Aligned admin Select2 fields with WordPress 7.0 form control sizing. [#3291](https://github.com/gocodebox/lifterlms/issues/3291)
-+ Fixed lesson completion being rejected when the Mark Complete button was clicked the moment the minimum time requirement was reached, before the next time-tracking heartbeat had persisted the elapsed time. [#3295](https://github.com/gocodebox/lifterlms/issues/3295)
-+ Prevented a fatal error when cloning a course or creating a course cohort if a cloned lesson or course could not be loaded during prerequisite handling.
-
-##### Developer Notes
-
-+ Corrected the REST API student progress `status` property description to reflect the completion status rather than the enrollment status, and noted that the students ability lists LifterLMS students only.
-
-##### Security Fixes
-
-+ Additional checks on checkout completion redirects. Thanks [@enterlectury](https://github.com/enterlectury)!
-+ Additional checks when creating users during course import. Thanks [@enterlectury](https://github.com/enterlectury)!
-+ Additional authorization checks on REST API key and webhook admin actions. Thanks [@enterlectury](https://github.com/enterlectury)!
 
 
 [Read the full changelog](https://make.lifterlms.com/tag/lifterlms/?utm_source=LifterLMS%20Plugin&utm_medium=README&utm_campaign=Readme%20to%20Sale)

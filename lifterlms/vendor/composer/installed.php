@@ -3,7 +3,7 @@
         'name' => 'gocodebox/lifterlms',
         'pretty_version' => 'dev-trunk',
         'version' => 'dev-trunk',
-        'reference' => '8289aeb1842892de4ee574185c741721d42941d3',
+        'reference' => 'd06cdb6a05d82e17d073f9afb7a72f696ec08745',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -31,7 +31,7 @@
         'gocodebox/lifterlms' => array(
             'pretty_version' => 'dev-trunk',
             'version' => 'dev-trunk',
-            'reference' => '8289aeb1842892de4ee574185c741721d42941d3',
+            'reference' => 'd06cdb6a05d82e17d073f9afb7a72f696ec08745',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
