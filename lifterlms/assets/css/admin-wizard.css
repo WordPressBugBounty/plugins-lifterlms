@@ -278,7 +278,16 @@ ul.llms-importable-courses li.llms-importable-course .llms-switch input.llms-tog
   width: 4px;
 }
 .llms-setup-progress li.current {
+  border-bottom-color: #ccc;
   font-weight: 700;
+}
+.llms-setup-progress li.current:before {
+  border-bottom: 4px solid #466dd8;
+  bottom: -4px;
+  content: "";
+  left: 0;
+  position: absolute;
+  width: 50%;
 }
 .llms-setup-progress li.current:after {
   background: #fff;

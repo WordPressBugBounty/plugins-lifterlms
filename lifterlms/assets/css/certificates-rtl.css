@@ -59,6 +59,24 @@ body {
   margin-top: 0 !important;
   margin-bottom: 0 !important;
 }
+.llms-certificate-container.cert-template-v2 > .aligncenter {
+  margin-right: auto;
+  margin-left: auto;
+}
+.llms-certificate-container.cert-template-v2 > .alignleft {
+  float: left;
+  -webkit-margin-start: 0;
+          margin-inline-start: 0;
+  -webkit-margin-end: 2em;
+          margin-inline-end: 2em;
+}
+.llms-certificate-container.cert-template-v2 > .alignright {
+  float: right;
+  -webkit-margin-start: 2em;
+          margin-inline-start: 2em;
+  -webkit-margin-end: 0;
+          margin-inline-end: 0;
+}
 
 /**
  * Certificate Actions Footer.

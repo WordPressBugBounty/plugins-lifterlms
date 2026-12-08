@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: LifterLMS 11.1.2\n"
+"Project-Id-Version: LifterLMS 11.1.3\n"
 "Report-Msgid-Bugs-To: https://lifterlms.com/my-account/my-tickets\n"
 "Last-Translator: Team LifterLMS <team@lifterlms.com>\n"
 "Language-Team: Team LifterLMS <team@lifterlms.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-03T15:35:28+00:00\n"
+"POT-Creation-Date: 2026-12-07T17:13:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: llms/dev 0.3.1\n"
 "X-Domain: lifterlms\n"
@@ -94,7 +94,7 @@ msgid "Back"
 msgstr ""
 
 #: includes/abstracts/abstract.llms.admin.table.php:847
-#: includes/shortcodes/class.llms.shortcodes.php:382
+#: includes/shortcodes/class.llms.shortcodes.php:389
 #: templates/admin/customers/orders.php:55
 #: templates/loop/pagination.php:40
 #: templates/myaccount/my-grades.php:57
@@ -114,7 +114,7 @@ msgstr ""
 msgid "Select All"
 msgstr ""
 
-#: includes/abstracts/abstract.llms.admin.table.php:1187
+#: includes/abstracts/abstract.llms.admin.table.php:1188
 msgid "No results were found."
 msgstr ""
 
@@ -383,7 +383,7 @@ msgstr ""
 #: includes/admin/post-types/meta-boxes/class.llms.meta.box.award.engagement.submit.php:206
 #: includes/admin/reporting/tables/llms.table.quiz.attempts.php:291
 #: includes/class.llms.roles.php:363
-#: includes/class.llms.view.manager.php:265
+#: includes/class.llms.view.manager.php:270
 #: includes/functions/updates/llms-functions-updates-303.php:28
 #: libraries/lifterlms-rest/includes/abilities/class-llms-rest-abilities.php:158
 #: assets/js/llms-admin-certificate-editor.js:31
@@ -422,7 +422,7 @@ msgstr ""
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1401
 #: includes/admin/reporting/tables/llms.table.quiz.non.attempts.php:356
 #: includes/admin/reporting/tables/llms.table.students.php:616
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:610
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:613
 #: includes/notifications/controllers/class.llms.notification.controller.manual.payment.due.php:107
 #: includes/notifications/controllers/class.llms.notification.controller.order.failed.php:181
 #: includes/notifications/controllers/class.llms.notification.controller.purchase.receipt.php:132
@@ -548,7 +548,7 @@ msgstr ""
 #: includes/admin/reporting/tables/llms.table.quiz.non.attempts.php:371
 #: includes/admin/reporting/tables/llms.table.student.courses.php:241
 #: includes/admin/reporting/tables/llms.table.student.memberships.php:139
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:620
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:623
 #: includes/notifications/views/class.llms.notification.view.quiz.graded.php:79
 #: includes/privacy/class-llms-privacy-exporters.php:314
 #: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings-webhooks.php:71
@@ -893,7 +893,7 @@ msgstr ""
 #: includes/admin/class-llms-admin-page-orders.php:182
 #: includes/admin/class-llms-admin-page-orders.php:183
 #: includes/admin/class-llms-admin-page-orders.php:278
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:708
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:711
 #: includes/admin/settings/class.llms.settings.accounts.php:225
 msgid "Subscriptions"
 msgstr ""
@@ -1737,12 +1737,12 @@ msgstr ""
 msgid "Action failed. Please refresh the page and retry."
 msgstr ""
 
-#: includes/admin/class.llms.admin.notices.php:324
+#: includes/admin/class.llms.admin.notices.php:339
 #: libraries/lifterlms-rest/includes/admin/class-llms-rest-admin-settings.php:131
 msgid "Dismiss"
 msgstr ""
 
-#: includes/admin/class.llms.admin.notices.php:338
+#: includes/admin/class.llms.admin.notices.php:353
 msgid "Remind me later"
 msgstr ""
 
@@ -2403,7 +2403,7 @@ msgstr ""
 
 #: includes/admin/post-types/meta-boxes/class.llms.meta.box.coupon.php:64
 #: includes/admin/post-types/meta-boxes/class.llms.meta.box.coupon.php:70
-#: includes/class.llms.ajax.handler.php:1158
+#: includes/class.llms.ajax.handler.php:1200
 #: includes/llms.functions.core.php:1105
 msgid "ID#"
 msgstr ""
@@ -3849,7 +3849,7 @@ msgstr ""
 #: includes/admin/post-types/post-tables/class.llms.admin.post.table.lessons.php:101
 #: includes/admin/post-types/post-tables/class.llms.admin.post.table.orders.php:57
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1431
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:645
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:648
 #: includes/class.llms.l10n.frontend.php:171
 #: includes/class.llms.l10n.frontend.php:342
 #: includes/class.llms.l10n.frontend.php:407
@@ -3880,7 +3880,7 @@ msgstr ""
 
 #: includes/admin/post-types/post-tables/class.llms.admin.post.table.orders.php:51
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1381
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:590
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:593
 #: includes/class.llms.post-types.php:759
 #: templates/admin/customers/orders-table.php:27
 #: templates/admin/receipt-transaction.php:106
@@ -3902,7 +3902,7 @@ msgstr ""
 
 #: includes/admin/post-types/post-tables/class.llms.admin.post.table.orders.php:54
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1406
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:615
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:618
 #: includes/privacy/class-llms-privacy.php:98
 #: templates/admin/customers/orders-table.php:28
 #: templates/admin/receipt-transaction.php:110
@@ -3916,7 +3916,7 @@ msgid "Product"
 msgstr ""
 
 #: includes/admin/post-types/post-tables/class.llms.admin.post.table.orders.php:55
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:630
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:633
 #: templates/admin/customers/orders-table.php:30
 msgid "Revenue"
 msgstr ""
@@ -4077,6 +4077,7 @@ msgstr ""
 #: includes/admin/post-types/tables/class.llms.table.student.management.php:399
 #: includes/admin/reporting/tables/llms.table.course.students.php:555
 #: includes/admin/reporting/tables/llms.table.membership.students.php:431
+#: includes/admin/reporting/tables/llms.table.student.courses.php:250
 msgid "Enrollment Updated"
 msgstr ""
 
@@ -4188,7 +4189,7 @@ msgstr ""
 
 #: includes/admin/reporting/tables/class-llms-table-customers.php:338
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1386
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:595
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:598
 msgid "Customer"
 msgstr ""
 
@@ -4295,7 +4296,7 @@ msgstr ""
 #: includes/admin/reporting/tables/llms.table.membership.students.php:410
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1396
 #: includes/admin/reporting/tables/llms.table.students.php:625
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:605
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:608
 #: includes/schemas/llms-user-information-fields.php:71
 #: libraries/lifterlms-blocks/assets/js/llms-blocks.js:32
 msgid "Last Name"
@@ -4305,7 +4306,7 @@ msgstr ""
 #: includes/admin/reporting/tables/llms.table.membership.students.php:415
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1391
 #: includes/admin/reporting/tables/llms.table.students.php:630
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:600
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:603
 #: includes/schemas/llms-user-information-fields.php:63
 #: libraries/lifterlms-blocks/assets/js/llms-blocks.js:32
 msgid "First Name"
@@ -4415,7 +4416,7 @@ msgid "Amount"
 msgstr ""
 
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1421
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:640
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:643
 #: templates/checkout/form-summary.php:44
 msgid "Access"
 msgstr ""
@@ -4431,7 +4432,7 @@ msgstr ""
 
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1441
 #: includes/admin/reporting/tables/llms.table.students.php:675
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:670
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:673
 #: includes/privacy/class-llms-privacy.php:113
 #: includes/privacy/class-llms-privacy.php:232
 msgid "Billing Address 1"
@@ -4439,7 +4440,7 @@ msgstr ""
 
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1446
 #: includes/admin/reporting/tables/llms.table.students.php:680
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:675
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:678
 #: includes/privacy/class-llms-privacy.php:114
 #: includes/privacy/class-llms-privacy.php:233
 msgid "Billing Address 2"
@@ -4447,7 +4448,7 @@ msgstr ""
 
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1451
 #: includes/admin/reporting/tables/llms.table.students.php:685
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:680
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:683
 #: includes/privacy/class-llms-privacy.php:115
 #: includes/privacy/class-llms-privacy.php:234
 msgid "Billing City"
@@ -4455,7 +4456,7 @@ msgstr ""
 
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1456
 #: includes/admin/reporting/tables/llms.table.students.php:690
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:685
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:688
 #: includes/privacy/class-llms-privacy.php:116
 #: includes/privacy/class-llms-privacy.php:235
 msgid "Billing State"
@@ -4463,13 +4464,13 @@ msgstr ""
 
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1461
 #: includes/admin/reporting/tables/llms.table.students.php:695
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:690
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:693
 msgid "Billing Zip"
 msgstr ""
 
 #: includes/admin/reporting/tables/llms.table.orders.transactions.php:1466
 #: includes/admin/reporting/tables/llms.table.students.php:700
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:695
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:698
 #: includes/privacy/class-llms-privacy.php:118
 #: includes/privacy/class-llms-privacy.php:237
 msgid "Billing Country"
@@ -4587,10 +4588,6 @@ msgstr ""
 msgid "Time on Lesson"
 msgstr ""
 
-#: includes/admin/reporting/tables/llms.table.student.courses.php:250
-msgid "Updated"
-msgstr ""
-
 #: includes/admin/reporting/tables/llms.table.student.courses.php:267
 msgid "This student is not enrolled in any courses."
 msgstr ""
@@ -4692,7 +4689,7 @@ msgstr ""
 msgid "Search by order number, customer name, or email..."
 msgstr ""
 
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:625
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:628
 #: includes/notifications/views/class.llms.notification.view.manual.payment.due.php:80
 #: includes/notifications/views/class.llms.notification.view.order.failed.php:50
 #: includes/notifications/views/class.llms.notification.view.payment.retry.php:84
@@ -4702,7 +4699,7 @@ msgstr ""
 msgid "Plan"
 msgstr ""
 
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:635
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:638
 #: templates/myaccount/my-orders.php:27
 #: templates/myaccount/my-orders.php:46
 #: templates/myaccount/my-subscriptions.php:32
@@ -4710,19 +4707,19 @@ msgstr ""
 msgid "Next Payment"
 msgstr ""
 
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:650
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:653
 msgid "Billing Frequency"
 msgstr ""
 
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:655
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:658
 msgid "Billing Period"
 msgstr ""
 
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:660
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:663
 msgid "Billing Length"
 msgstr ""
 
-#: includes/admin/reporting/tables/llms.table.subscriptions.php:665
+#: includes/admin/reporting/tables/llms.table.subscriptions.php:668
 msgid "Has Trial"
 msgstr ""
 
@@ -6350,7 +6347,7 @@ msgid "Define if and when the access to the plan expires."
 msgstr ""
 
 #: includes/admin/views/access-plans/access-plan.php:657
-#: includes/models/model.llms.order.php:549
+#: includes/models/model.llms.order.php:558
 msgid "Lifetime Access"
 msgstr ""
 
@@ -8067,11 +8064,11 @@ msgstr ""
 msgid "LifterLMS Membership Tag Taxonomy Template"
 msgstr ""
 
-#: includes/class-llms-db-ugrader.php:276
+#: includes/class-llms-db-ugrader.php:283
 msgid "Your database is being upgraded in the background. Feel free to leave this page. A notice like this will appear when the update is complete."
 msgstr ""
 
-#: includes/class-llms-db-ugrader.php:304
+#: includes/class-llms-db-ugrader.php:311
 msgid "The LifterLMS database update is complete."
 msgstr ""
 
@@ -8259,14 +8256,14 @@ msgstr ""
 #. Translators: %s = The user-submitted coupon code.
 #. Translators: %s = coupon code.
 #: includes/class-llms-order-generator.php:557
-#: includes/class.llms.ajax.handler.php:1276
-#: includes/functions/llms.functions.order.php:432
+#: includes/class.llms.ajax.handler.php:1318
+#: includes/functions/llms.functions.order.php:437
 #, php-format
 msgid "Coupon code \"%s\" not found."
 msgstr ""
 
 #: includes/class-llms-order-generator.php:594
-#: includes/functions/llms.functions.order.php:449
+#: includes/functions/llms.functions.order.php:454
 msgid "No payment method selected."
 msgstr ""
 
@@ -8354,7 +8351,7 @@ msgstr ""
 #: includes/class.llms.ajax.handler.php:57
 #: includes/class.llms.ajax.handler.php:83
 #: includes/class.llms.ajax.handler.php:110
-#: includes/class.llms.ajax.handler.php:1209
+#: includes/class.llms.ajax.handler.php:1251
 msgid "Missing required parameters"
 msgstr ""
 
@@ -8370,159 +8367,164 @@ msgstr ""
 msgid "There was a problem deleting your access plan, please try again."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:409
+#: includes/class.llms.ajax.handler.php:439
 msgid "Missing required parameters."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:415
+#: includes/class.llms.ajax.handler.php:445
 msgid "There was an error removing the course, please try again."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:445
+#: includes/class.llms.ajax.handler.php:475
 msgid "Invalid lesson."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:449
+#: includes/class.llms.ajax.handler.php:479
 msgid "This quiz does not belong to the specified lesson."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:454
+#: includes/class.llms.ajax.handler.php:484
+#: includes/class.llms.ajax.handler.php:495
 msgid "This quiz is not available."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:459
+#: includes/class.llms.ajax.handler.php:489
 msgid "This quiz is not associated with a valid course."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:463
+#: includes/class.llms.ajax.handler.php:499
 msgid "You must be enrolled in this course to take this quiz."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:513
-#: includes/class.llms.ajax.handler.php:617
-#: includes/class.llms.ajax.handler.php:704
-#: includes/class.llms.ajax.handler.php:770
-#: includes/class.llms.ajax.handler.php:882
-#: includes/class.llms.template.loader.php:451
+#: includes/class.llms.ajax.handler.php:505
+msgid "You must be a member of this site to take this quiz."
+msgstr ""
+
+#: includes/class.llms.ajax.handler.php:555
+#: includes/class.llms.ajax.handler.php:659
+#: includes/class.llms.ajax.handler.php:746
+#: includes/class.llms.ajax.handler.php:812
+#: includes/class.llms.ajax.handler.php:924
+#: includes/class.llms.template.loader.php:464
 msgid "You must be logged in to take quizzes."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:532
-#: includes/class.llms.ajax.handler.php:810
+#: includes/class.llms.ajax.handler.php:574
+#: includes/class.llms.ajax.handler.php:852
 msgid "You've reached the maximum number of attempts for this quiz."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:542
+#: includes/class.llms.ajax.handler.php:584
 msgid "You must spend the required minimum time on the lesson before taking the quiz."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:556
+#: includes/class.llms.ajax.handler.php:598
 msgid "There was an error starting the quiz. Please return to the lesson and begin again."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:575
+#: includes/class.llms.ajax.handler.php:617
 msgid "Unable to start quiz because the quiz does not contain any questions."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:622
+#: includes/class.llms.ajax.handler.php:664
 msgid "Attempt key is required."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:629
-#: includes/class.llms.ajax.handler.php:894
+#: includes/class.llms.ajax.handler.php:671
+#: includes/class.llms.ajax.handler.php:936
 msgid "The requested attempt could not be found."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:640
+#: includes/class.llms.ajax.handler.php:682
 msgid "No quiz found."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:650
+#: includes/class.llms.ajax.handler.php:692
 msgid "There was an error resuming the quiz. Please return to the lesson and begin again."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:662
+#: includes/class.llms.ajax.handler.php:704
 msgid "Unable to resume quiz because the quiz does not contain any questions."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:711
-#: includes/class.llms.ajax.handler.php:777
-#: includes/class.llms.ajax.handler.php:887
+#: includes/class.llms.ajax.handler.php:753
+#: includes/class.llms.ajax.handler.php:819
+#: includes/class.llms.ajax.handler.php:929
 msgid "Missing required parameters. Could not proceed."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:723
+#: includes/class.llms.ajax.handler.php:765
 msgid "There was an error retrieving the question. Please return to the lesson and try again."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:735
+#: includes/class.llms.ajax.handler.php:777
 msgid "Cannot find the requested question id. Please return to the lesson and try again."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:789
+#: includes/class.llms.ajax.handler.php:831
 msgid "There was an error recording your answer. Please return to the lesson and begin again."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:991
-#: includes/functions/llms.functions.order.php:326
-#: includes/functions/llms.functions.order.php:410
+#: includes/class.llms.ajax.handler.php:1033
+#: includes/functions/llms.functions.order.php:331
+#: includes/functions/llms.functions.order.php:415
 msgid "Invalid Access Plan ID."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1213
+#: includes/class.llms.ajax.handler.php:1255
 msgid "Invalid status"
 msgstr ""
 
 #. Translators: %s = action add|remove|delete.
-#: includes/class.llms.ajax.handler.php:1235
+#: includes/class.llms.ajax.handler.php:1277
 #, php-format
 msgid "Action \"%1$s\" failed. Please try again"
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1262
+#: includes/class.llms.ajax.handler.php:1304
 msgid "Please enter a coupon code."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1266
+#: includes/class.llms.ajax.handler.php:1308
 msgid "Please enter a plan ID."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1429
+#: includes/class.llms.ajax.handler.php:1479
 msgid "Invalid access plan ID."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1433
+#: includes/class.llms.ajax.handler.php:1483
 msgid "Access plan does not belong to this product."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1481
+#: includes/class.llms.ajax.handler.php:1531
 msgid "Missing tracking data."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1507
-#: includes/class.llms.ajax.handler.php:1595
+#: includes/class.llms.ajax.handler.php:1557
+#: includes/class.llms.ajax.handler.php:1645
 msgid "Session token is required."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1512
-#: includes/class.llms.ajax.handler.php:1600
+#: includes/class.llms.ajax.handler.php:1562
+#: includes/class.llms.ajax.handler.php:1650
 msgid "Invalid session token."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1517
+#: includes/class.llms.ajax.handler.php:1567
 msgid "You must be logged in."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1521
-#: includes/class.llms.ajax.handler.php:1605
+#: includes/class.llms.ajax.handler.php:1571
+#: includes/class.llms.ajax.handler.php:1655
 msgid "Invalid session."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1527
+#: includes/class.llms.ajax.handler.php:1577
 msgid "This session has been replaced. Please reload the page to continue tracking time."
 msgstr ""
 
-#: includes/class.llms.ajax.handler.php:1546
+#: includes/class.llms.ajax.handler.php:1596
 msgid "Rate limit exceeded."
 msgstr ""
 
@@ -10660,7 +10662,7 @@ msgstr ""
 msgid "Sorry, you are not allowed to delete %s with active subscriptions."
 msgstr ""
 
-#: includes/class.llms.query.php:494
+#: includes/class.llms.query.php:620
 msgctxt "slug"
 msgid "my_certificate"
 msgstr ""
@@ -10848,35 +10850,35 @@ msgstr ""
 msgid "Log In"
 msgstr ""
 
-#: includes/class.llms.template.loader.php:441
+#: includes/class.llms.template.loader.php:454
 msgid "You must be enrolled in the course to access this quiz."
 msgstr ""
 
-#: includes/class.llms.template.loader.php:932
+#: includes/class.llms.template.loader.php:945
 msgid "This content is restricted"
 msgstr ""
 
 #. Translators: %s = View manager role name.
-#: includes/class.llms.view.manager.php:156
+#: includes/class.llms.view.manager.php:161
 #, php-format
 msgid "Viewing as %s"
 msgstr ""
 
 #. Translators: %s = View manager role name.
-#: includes/class.llms.view.manager.php:178
+#: includes/class.llms.view.manager.php:183
 #, php-format
 msgid "View as %s"
 msgstr ""
 
-#: includes/class.llms.view.manager.php:263
+#: includes/class.llms.view.manager.php:268
 msgid "Myself"
 msgstr ""
 
-#: includes/class.llms.view.manager.php:264
+#: includes/class.llms.view.manager.php:269
 msgid "Visitor"
 msgstr ""
 
-#: includes/class.llms.view.manager.php:421
+#: includes/class.llms.view.manager.php:426
 msgid "This is a preview of the Open Registration form but Open Registration is currently disabled. Enable Open Registration to allow users to create accounts on this page."
 msgstr ""
 
@@ -10915,21 +10917,21 @@ msgstr ""
 msgid "Missing order information."
 msgstr ""
 
-#: includes/controllers/class-llms-controller-checkout.php:630
+#: includes/controllers/class-llms-controller-checkout.php:633
 msgid "Invalid order."
 msgstr ""
 
-#: includes/controllers/class-llms-controller-checkout.php:635
+#: includes/controllers/class-llms-controller-checkout.php:638
 msgid "Missing gateway information."
 msgstr ""
 
-#: includes/controllers/class-llms-controller-checkout.php:647
+#: includes/controllers/class-llms-controller-checkout.php:650
 #: libraries/lifterlms-helper/includes/class-llms-helper-upgrader.php:126
 msgid "Invalid action."
 msgstr ""
 
 #. Translators: %1$s = old payment gateway ID; %2$s = new payment gateway ID.
-#: includes/controllers/class-llms-controller-checkout.php:702
+#: includes/controllers/class-llms-controller-checkout.php:705
 #, php-format
 msgid "Payment source updated by customer. Payment gateway changed from \"%1$s\" to \"%2$s\"."
 msgstr ""
@@ -11340,7 +11342,7 @@ msgstr ""
 
 #: includes/forms/controllers/class.llms.controller.account.php:198
 #: includes/forms/controllers/class.llms.controller.registration.php:112
-#: includes/functions/llms.functions.order.php:481
+#: includes/functions/llms.functions.order.php:486
 msgid "An unknown error occurred when attempting to create an account, please try again."
 msgstr ""
 
@@ -11661,53 +11663,53 @@ msgctxt "Symbol for millimeters"
 msgid "mm"
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:71
+#: includes/functions/llms.functions.order.php:76
 msgid "A valid order or access plan must be supplied."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:76
+#: includes/functions/llms.functions.order.php:81
 msgid "The selected payment gateway is not valid."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:78
+#: includes/functions/llms.functions.order.php:83
 msgid "The selected payment gateway is not available."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:81
+#: includes/functions/llms.functions.order.php:86
 msgid "The selected payment gateway is not available for the given plan."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:83
+#: includes/functions/llms.functions.order.php:88
 msgid "The selected payment gateway does not support recurring payments."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:85
+#: includes/functions/llms.functions.order.php:90
 msgid "The selected payment gateway does not support one-time payments."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:329
+#: includes/functions/llms.functions.order.php:334
 msgid "This access plan is not available."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:333
+#: includes/functions/llms.functions.order.php:338
 msgid "This product is not available for purchase."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:396
+#: includes/functions/llms.functions.order.php:401
 #, php-format
 msgid "You must agree to the %s to continue."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:403
+#: includes/functions/llms.functions.order.php:408
 msgid "Missing an Access Plan ID."
 msgstr ""
 
-#: includes/functions/llms.functions.order.php:460
+#: includes/functions/llms.functions.order.php:465
 msgid "Missing customer information."
 msgstr ""
 
 #. Translators: %2$s = The product type (course/membership); %1$s = product permalink.
-#: includes/functions/llms.functions.order.php:505
+#: includes/functions/llms.functions.order.php:510
 #: includes/shortcodes/class.llms.shortcode.checkout.php:82
 #, php-format
 msgid "You already have access to this %2$s! Visit your dashboard <a href=\"%1$s\">here.</a>"
@@ -12341,77 +12343,77 @@ msgstr ""
 msgid "This coupon cannot be used to purchase \"%s\"."
 msgstr ""
 
-#: includes/models/model.llms.order.php:208
+#: includes/models/model.llms.order.php:217
 msgctxt "default order note author"
 msgid "LifterLMS"
 msgstr ""
 
-#: includes/models/model.llms.order.php:209
+#: includes/models/model.llms.order.php:218
 msgctxt "default order note author"
 msgid "LifterLms"
 msgstr ""
 
-#: includes/models/model.llms.order.php:561
+#: includes/models/model.llms.order.php:570
 msgid "To be Determined"
 msgstr ""
 
 #. translators: %s: date when access expired
-#: includes/models/model.llms.order.php:595
+#: includes/models/model.llms.order.php:604
 #, php-format
 msgctxt "access plan expiration"
 msgid "Expired: %s"
 msgstr ""
 
 #. translators: %s: date when access expires
-#: includes/models/model.llms.order.php:599
+#: includes/models/model.llms.order.php:608
 #, php-format
 msgctxt "access plan expiration"
 msgid "Expires: %s"
 msgstr ""
 
-#: includes/models/model.llms.order.php:714
+#: includes/models/model.llms.order.php:723
 msgid "Anonymous"
 msgstr ""
 
 #. Translators: %1$s = Transaction creation date.
-#: includes/models/model.llms.order.php:762
+#: includes/models/model.llms.order.php:771
 #, php-format
 msgid "Order &ndash; %1$s"
 msgstr ""
 
-#: includes/models/model.llms.order.php:800
+#: includes/models/model.llms.order.php:809
 #: includes/models/model.llms.transaction.php:255
 #, php-format
 msgid "Payment gateway %s could not be located or is no longer enabled"
 msgstr ""
 
-#: includes/models/model.llms.order.php:921
+#: includes/models/model.llms.order.php:930
 msgid "Order is not recurring"
 msgstr ""
 
-#: includes/models/model.llms.order.php:923
+#: includes/models/model.llms.order.php:932
 msgid "Invalid order status"
 msgstr ""
 
-#: includes/models/model.llms.order.php:932
+#: includes/models/model.llms.order.php:941
 msgid "No more payments due"
 msgstr ""
 
-#: includes/models/model.llms.order.php:1722
+#: includes/models/model.llms.order.php:1787
 msgid "Order payment plan completed."
 msgstr ""
 
-#: includes/models/model.llms.order.php:1761
+#: includes/models/model.llms.order.php:1826
 msgid "Maximum retry attempts reached."
 msgstr ""
 
 #. Translators: %s = next attempt date.
-#: includes/models/model.llms.order.php:1790
+#: includes/models/model.llms.order.php:1855
 #, php-format
 msgid "Automatic retry attempt scheduled for %s"
 msgstr ""
 
-#: includes/models/model.llms.order.php:2155
+#: includes/models/model.llms.order.php:2220
 msgid "Next recurring payment due date is not valid"
 msgstr ""
 
@@ -12966,7 +12968,7 @@ msgstr ""
 #: includes/notifications/views/class.llms.notification.view.payment.retry.php:108
 #: includes/notifications/views/class.llms.notification.view.upcoming.payment.reminder.php:112
 #: includes/notifications/views/class.llms.notification.view.upcoming.payment.reminder.php:126
-#: templates/checkout/form-switch-source.php:46
+#: templates/checkout/form-switch-source.php:47
 msgid "Update Payment Method"
 msgstr ""
 
@@ -14028,7 +14030,7 @@ msgstr ""
 msgid "No products were found matching your selection."
 msgstr ""
 
-#: includes/shortcodes/class.llms.shortcodes.php:381
+#: includes/shortcodes/class.llms.shortcodes.php:388
 #: templates/admin/customers/orders.php:42
 #: templates/loop/pagination.php:39
 #: templates/myaccount/my-grades.php:56
@@ -24750,9 +24752,56 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. Translators: %s = License Key
-#: libraries/lifterlms-helper/includes/class-llms-helper-keys.php:145
+#: libraries/lifterlms-helper/includes/class-llms-helper-keys.php:307
+#, php-format
+msgid "The license \"%s\" is no longer valid and was deactivated. It will be reactivated on this site automatically if it becomes valid again. Please visit your account dashboard at https://lifterlms.com/my-account for more information."
+msgstr ""
+
+#. Translators: %s = License Key
+#: libraries/lifterlms-helper/includes/class-llms-helper-keys.php:310
 #, php-format
 msgid "The license \"%s\" is no longer valid and was deactivated. Please visit your account dashboard at https://lifterlms.com/my-account for more information."
+msgstr ""
+
+#. Translators: %1$s = Add-on name; %2$s = Opening anchor tag to the add-ons screen; %3$s = Closing anchor tag; %4$s = Opening anchor tag to the LifterLMS.com pricing page.
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:128
+#, php-format
+msgid "%1$s is not covered by an active license key, so it does not receive updates. %2$sEnter a license key%3$s or %4$spurchase a license%3$s."
+msgstr ""
+
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:206
+msgid "Your LifterLMS License Has Expired…"
+msgstr ""
+
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:207
+msgid "Your paid add-ons will continue to work as is, but this site no longer receives security updates, new releases, or priority support. Renew your license or get a new one to keep everything current and protected. And regain access to the talented LifterLMS support team when you need it."
+msgstr ""
+
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:209
+msgid "Activate My License"
+msgstr ""
+
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:210
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:216
+msgid "Enter a License Key"
+msgstr ""
+
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:213
+msgid "Activate Your LifterLMS License Key"
+msgstr ""
+
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:214
+msgid "This site runs paid LifterLMS add-ons that are not covered by an active license key. They will continue to work as is, but they do not receive security updates or new releases, and priority support is not available. Enter your license key or get a license to keep everything current and protected."
+msgstr ""
+
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:217
+msgid "Compare LifterLMS Plans"
+msgstr ""
+
+#. Translators: %s = Comma-separated list of add-on names.
+#: libraries/lifterlms-helper/includes/class-llms-helper-license-notices.php:229
+#, php-format
+msgid "Add-ons without a license: %s."
 msgstr ""
 
 #: libraries/lifterlms-helper/includes/class-llms-helper-upgrader.php:122
@@ -25826,7 +25875,7 @@ msgstr ""
 msgid "\"%s\" is not a valid permission."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/class-llms-rest-authentication.php:439
+#: libraries/lifterlms-rest/includes/class-llms-rest-authentication.php:465
 msgid "LifterLMS REST API"
 msgstr ""
 
@@ -26053,12 +26102,12 @@ msgstr ""
 msgid "Retrieve access plans for a specific list of one or more posts. Accepts a course/membership id or comma separated list of course/membership ids."
 msgstr ""
 
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-access-plans-controller.php:585
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-access-plans-controller.php:643
 msgid "Sorry, you are not allowed to manage access plans for the requested product."
 msgstr ""
 
 #. Translators: %1$d = access plans limit per product, %2$s access plan post type plural name, %3$s product post type singular name.
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-access-plans-controller.php:994
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-access-plans-controller.php:1052
 #, php-format
 msgid "Only %1$d %2$s allowed per %3$s"
 msgstr ""
@@ -26502,7 +26551,7 @@ msgid "You are not allowed to list instructors."
 msgstr ""
 
 #: libraries/lifterlms-rest/includes/server/class-llms-rest-instructors-controller.php:316
-#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:473
+#: libraries/lifterlms-rest/includes/server/class-llms-rest-students-controller.php:483
 msgid "You are not allowed to edit this user."
 msgstr ""
 
@@ -27819,7 +27868,7 @@ msgid "Only pending orders can be confirmed. View your %1$sorder history%2$s for
 msgstr ""
 
 #: templates/checkout/form-confirm-payment.php:97
-#: templates/checkout/form-switch-source.php:85
+#: templates/checkout/form-switch-source.php:88
 msgid "Payment Method:"
 msgstr ""
 
@@ -27861,25 +27910,25 @@ msgstr ""
 msgid "Terms"
 msgstr ""
 
-#: templates/checkout/form-switch-source.php:25
-#: templates/checkout/form-switch-source.php:32
+#: templates/checkout/form-switch-source.php:26
+#: templates/checkout/form-switch-source.php:33
 msgid "Save and Continue"
 msgstr ""
 
-#: templates/checkout/form-switch-source.php:27
+#: templates/checkout/form-switch-source.php:28
 msgid "Save Payment Method"
 msgstr ""
 
-#: templates/checkout/form-switch-source.php:30
+#: templates/checkout/form-switch-source.php:31
 msgid "Reactivate Subscription"
 msgstr ""
 
-#: templates/checkout/form-switch-source.php:34
+#: templates/checkout/form-switch-source.php:35
 msgid "Save and Pay Now"
 msgstr ""
 
 #. Translators: %s = formatted price / amount due.
-#: templates/checkout/form-switch-source.php:75
+#: templates/checkout/form-switch-source.php:78
 #, php-format
 msgid "Due Now: %s"
 msgstr ""

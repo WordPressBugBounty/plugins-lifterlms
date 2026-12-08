@@ -1493,6 +1493,9 @@ svg .llms-animated-circle {
 .llms-loop-item-content .llms-loop-link:visited {
   color: #010101;
 }
+.llms-loop-item-content .llms-loop-title .llms-loop-link, .llms-loop-item-content .llms-loop-title .llms-loop-link:visited {
+  color: inherit;
+}
 .llms-loop-item-content .llms-featured-image {
   display: block;
   max-width: 100%;

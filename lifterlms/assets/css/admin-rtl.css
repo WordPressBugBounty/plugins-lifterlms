@@ -1183,6 +1183,10 @@ Form Styles
   max-width: 100%;
 }
 
+body .llms-search-control__menu-portal {
+  z-index: 100001;
+}
+
 /**
  * Align Select2 with WordPress 7.0+ form controls.
  *
@@ -1229,6 +1233,19 @@ Form Styles
 }
 .llms-wp-version-gte-70 .select2-search--inline .select2-search__field {
   min-height: 38px;
+}
+@media screen and (min-width: 783px) {
+  .llms-wp-version-gte-70 .tablenav .select2-container .select2-selection--single {
+    height: 32px;
+  }
+  .llms-wp-version-gte-70 .tablenav .select2-container .select2-selection--single .select2-selection__rendered {
+    font-size: 14px;
+    line-height: 30px;
+    padding-right: 8px;
+  }
+  .llms-wp-version-gte-70 .tablenav .select2-container .select2-selection--single .select2-selection__arrow {
+    height: 30px;
+  }
 }
 
 a.llms-voucher-delete {
@@ -2374,6 +2391,18 @@ div[id^=lifterlms-] .inside {
   color: #111;
   padding: 20px;
 }
+.notice.llms-admin-notice .llms-admin-notice-content, #lifterlms-notifications .lifterlms_notification .llms-admin-notice-content {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.notice.llms-admin-notice .llms-admin-notice-content:has(> .notice-dismiss), #lifterlms-notifications .lifterlms_notification .llms-admin-notice-content:has(> .notice-dismiss) {
+  padding-left: 40px;
+}
+@media screen and (max-width: 782px) {
+  .notice.llms-admin-notice .llms-admin-notice-content:has(> .notice-dismiss), #lifterlms-notifications .lifterlms_notification .llms-admin-notice-content:has(> .notice-dismiss) {
+    padding-left: 54px;
+  }
+}
 .notice.llms-admin-notice h3, #lifterlms-notifications .lifterlms_notification h3 {
   font-size: 18px;
   font-weight: 700;
@@ -3234,6 +3263,11 @@ body:not(.admin-color-fresh) .llms-award-engagement-submitbox .llms-mb-list.post
 }
 .llms-metabox .llms-access-plan .llms-metabox-field {
   margin: 15px 0;
+}
+#side-sortables .llms-metabox .llms-access-plan .llms-metabox-field {
+  float: none;
+  width: 100%;
+  padding-left: 0;
 }
 .llms-metabox .llms-access-plan .llms-required {
   color: #bb231c;
