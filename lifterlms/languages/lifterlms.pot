@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: LifterLMS 11.1.3\n"
+"Project-Id-Version: LifterLMS 11.1.4\n"
 "Report-Msgid-Bugs-To: https://lifterlms.com/my-account/my-tickets\n"
 "Last-Translator: Team LifterLMS <team@lifterlms.com>\n"
 "Language-Team: Team LifterLMS <team@lifterlms.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T17:13:52+00:00\n"
+"POT-Creation-Date: 2026-12-10T14:16:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: llms/dev 0.3.1\n"
 "X-Domain: lifterlms\n"
@@ -11375,7 +11375,7 @@ msgid "Your password has been updated."
 msgstr ""
 
 #: includes/forms/controllers/class.llms.controller.account.php:424
-#: includes/functions/llms.functions.person.php:454
+#: includes/functions/llms.functions.person.php:472
 msgid "This password reset key is invalid or has already been used. Please reset your password again if needed."
 msgstr ""
 
@@ -11715,38 +11715,38 @@ msgstr ""
 msgid "You already have access to this %2$s! Visit your dashboard <a href=\"%1$s\">here.</a>"
 msgstr ""
 
-#: includes/functions/llms.functions.person.php:222
+#: includes/functions/llms.functions.person.php:240
 msgid "strong"
 msgstr ""
 
-#: includes/functions/llms.functions.person.php:223
+#: includes/functions/llms.functions.person.php:241
 msgid "medium"
 msgstr ""
 
-#: includes/functions/llms.functions.person.php:224
+#: includes/functions/llms.functions.person.php:242
 msgid "weak"
 msgstr ""
 
-#: includes/functions/llms.functions.person.php:225
+#: includes/functions/llms.functions.person.php:243
 msgid "very weak"
 msgstr ""
 
-#: includes/functions/llms.functions.person.php:257
+#: includes/functions/llms.functions.person.php:275
 msgid "A password with at least 8 characters is required. To make it stronger, use both upper and lower case letters, numbers, and symbols."
 msgstr ""
 
 #. Translators: %s = Minimum password strength.
-#: includes/functions/llms.functions.person.php:262
+#: includes/functions/llms.functions.person.php:280
 #: includes/functions/updates/llms-functions-updates-1100.php:51
 #, php-format
 msgid "A %s password is required with at least 8 characters. To make it stronger, use both upper and lower case letters, numbers, and symbols."
 msgstr ""
 
-#: includes/functions/llms.functions.person.php:437
+#: includes/functions/llms.functions.person.php:455
 msgid "The password reset key could not be found. Please reset your password again if needed."
 msgstr ""
 
-#: includes/functions/llms.functions.person.php:442
+#: includes/functions/llms.functions.person.php:460
 msgid "The password reset key is in an invalid format. Please reset your password again if needed."
 msgstr ""
 
@@ -12512,7 +12512,7 @@ msgstr ""
 msgid "Single"
 msgstr ""
 
-#: includes/models/model.llms.user.certificate.php:748
+#: includes/models/model.llms.user.certificate.php:753
 msgid "Loading custom HTML from the certificate template is deprecated. All HTML should be added to the certificate directly via the editor or applied via post content filters."
 msgstr ""
 
@@ -24752,13 +24752,13 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. Translators: %s = License Key
-#: libraries/lifterlms-helper/includes/class-llms-helper-keys.php:307
+#: libraries/lifterlms-helper/includes/class-llms-helper-keys.php:308
 #, php-format
 msgid "The license \"%s\" is no longer valid and was deactivated. It will be reactivated on this site automatically if it becomes valid again. Please visit your account dashboard at https://lifterlms.com/my-account for more information."
 msgstr ""
 
 #. Translators: %s = License Key
-#: libraries/lifterlms-helper/includes/class-llms-helper-keys.php:310
+#: libraries/lifterlms-helper/includes/class-llms-helper-keys.php:311
 #, php-format
 msgid "The license \"%s\" is no longer valid and was deactivated. Please visit your account dashboard at https://lifterlms.com/my-account for more information."
 msgstr ""

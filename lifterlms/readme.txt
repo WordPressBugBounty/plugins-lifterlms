@@ -7,7 +7,7 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 11.1.3
+Stable tag: 11.1.4
 
 Complete WordPress LMS (learning management system) to create, launch, and scale eLearning: sell online courses, memberships, quizzes, and training.
 
@@ -550,6 +550,22 @@ Please contact the LifterLMS team directly to report a security issue: [https://
 
 == Changelog ==
 
+= v11.1.4 - 2026-12-10 =
+
+##### New Features
+
++ Added the `llms_can_user_bypass_restrictions` filter to allow custom and third-party roles to bypass enrollment, drip, and prerequisite restrictions.
+
+##### Bug Fixes
+
++ Improved license key status checks.
+
+##### Security Fixes
+
++ Additional checks when authorizing protected media.
++ Additional security enhancements.
+
+
 = v11.1.3 - 2026-12-07 =
 
 ##### Updates and Enhancements
@@ -858,36 +874,6 @@ Please contact the LifterLMS team directly to report a security issue: [https://
 + [templates/admin/customers/orders-table.php](https://github.com/gocodebox/lifterlms/blob/10.3.0/templates/admin/customers/orders-table.php)
 + [templates/admin/customers/orders.php](https://github.com/gocodebox/lifterlms/blob/10.3.0/templates/admin/customers/orders.php)
 + [templates/admin/customers/overview.php](https://github.com/gocodebox/lifterlms/blob/10.3.0/templates/admin/customers/overview.php)
-
-
-= v10.2.1 - 2026-09-14 =
-
-##### New Features
-
-+ Added informative notices about available add-ons in the admin.
-+ Makes Course IDs easier to find. [#3321](https://github.com/gocodebox/lifterlms/issues/3321) Thanks [@robindevitt](https://github.com/robindevitt)!
-
-##### Updates and Enhancements
-
-+ Added a Name Your Price add-on option to the new access plan dialog and removed the Sale template.
-+ Redirected the setup wizard skip button to the LifterLMS dashboard and added a Launch Setup Wizard link on the plugins screen.
-+ Updates for PHP 8.4 compatibility.
-
-##### Bug Fixes
-
-+ Fixed interactive blocks not working in focus mode. [#3350](https://github.com/gocodebox/lifterlms/issues/3350)
-+ Disabled the Mark Complete button in markup while a lesson's minimum time is still running, and left it disabled when other progression requirements remain. [#3352](https://github.com/gocodebox/lifterlms/issues/3352)
-
-##### Security Fixes
-
-+ Hardened certificate export handling. Thanks [@s3rt4c](https://github.com/s3rt4c)!
-+ Additional checks in admin reporting. Thanks [@s3rt4c](https://github.com/s3rt4c)!
-+ Additional authorization checks on REST API endpoints. Thanks [@s3rt4c](https://github.com/s3rt4c) and [@MrDarkRoot](https://github.com/MrDarkRoot)!
-
-##### Updated Templates
-
-+ [templates/course/complete-lesson-link.php](https://github.com/gocodebox/lifterlms/blob/10.2.1/templates/course/complete-lesson-link.php)
-+ [templates/single-lesson-focus.php](https://github.com/gocodebox/lifterlms/blob/10.2.1/templates/single-lesson-focus.php)
 
 
 [Read the full changelog](https://make.lifterlms.com/tag/lifterlms/?utm_source=LifterLMS%20Plugin&utm_medium=README&utm_campaign=Readme%20to%20Sale)
